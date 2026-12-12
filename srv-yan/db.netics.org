@@ -1,0 +1,10 @@
+$TTL 86400
+@ IN SOA ns1.netics.org. admin.netics.org. (
+  1           ; serial
+  3600        ; refresh
+  1800        ; retry
+  604800      ; expire
+  86400 )     ; minimum
+  IN NS ns1.netics.org.
+ns1 IN A 192.198.2.130
+www IN A 192.198.2.130
